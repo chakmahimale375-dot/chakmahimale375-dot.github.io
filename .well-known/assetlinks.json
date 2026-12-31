@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.chakmahimale375_dot.twa",
+        "sha256_cert_fingerprints": ["9E:DB:93:08:41:F9:9D:D5:3F:E6:54:0E:76:6C:E8:B5:04:A2:29:00:04:D7:FA:1D:67:22:9B:A6:8E:0C:F5:4E"]
+      }
+    }]
